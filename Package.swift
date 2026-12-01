@@ -20,7 +20,7 @@ let package = Package(
     ],
     dependencies: [
         // Mark: Dependencies Begin
-        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0-beta1"),
+        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0"),
         .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", .upToNextMinor(from: "13.12.0")),
         // Mark: Dependencies End
     ],
@@ -40,13 +40,13 @@ let package = Package(
         // Mark: Binary Targets
         .binaryTarget(
             name: "AATGoogleAdsAdapter",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/AATGoogleAdsAdapter.zip",
-            checksum: "ddb1eacbcd8f855aabe737bfff5f5916607405727d9fa9b2e6bfc20649872bcf"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/AATGoogleAdsAdapter.zip",
+            checksum: "3330f9b7fad37084291be5a7c381fc7e1efa676ceb89307e247a7f1c3fabbb25"
         ),
         .binaryTarget(
             name: "AATAdMobMediationAdapter",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/AATAdMobMediationAdapter.zip",
-            checksum: "62b898f3ed91f48dacb78dc79a5922d4aa47f71cb712560f8a4793a2009931cd"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/AATAdMobMediationAdapter.zip",
+            checksum: "003ce874bc94eb4ec5c4f707eb434f7cc7eacbbece79ebacdd381b7bf997ae62"
         ),
     ]
 )
